@@ -54,4 +54,4 @@ npm run build
 
 ## License
 
-MIT
+Proprietary — see [LICENSE](LICENSE). You may use the compiled application personally, but you may not redistribute, sell, repackage, or make derivative works available to others.
